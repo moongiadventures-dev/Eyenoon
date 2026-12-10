@@ -556,37 +556,37 @@
     {
       "id": "cartier",
       "name": "Cartier",
-      "source_note": "Model names and imagery from MR PORTER and FashionEyewear Cartier optical listings at build time (cartier.com does not sell optical frames).",
+      "source_note": "Model names and imagery from FashionEyewear Cartier optical listings at build time (cartier.com does not sell optical frames).",
       "frames": [
         {
-          "model": "Santos de Cartier Gold-Tone Titanium Glasses",
-          "image": "images/optical/cartier/Santos-de-Cartier-Gold-Tone-Titanium-Glasses.jpg",
-          "detail_url": "https://www.mrporter.com/en-us/mens/product/cartier-eyewear/accessories/glasses/santos-de-cartier-gold-tone-titanium-glasses/46376663163187887",
-          "description": "A rimless Santos de Cartier frame in lightweight titanium, letting the signature gold-tone screw hardware take centre stage on slim temples."
+          "model": "Première de Cartier Pilot Glasses CT0410O",
+          "image": "images/optical/cartier/Premiere-de-Cartier-Pilot-Glasses-CT0410O.jpg",
+          "detail_url": "https://www.fashioneyewear.com/en-us/products/cartier-ct0410o",
+          "description": "A single-bridge pilot shape with a titanium front and beta-titanium Première temples, finished with Godron and C de Cartier details at the hinge."
         },
         {
-          "model": "Santos de Cartier Aviator-Style Silver-Tone Glasses",
-          "image": "images/optical/cartier/Santos-de-Cartier-Aviator-Style-Silver-Tone-Glasses.jpg",
-          "detail_url": "https://www.mrporter.com/en-us/mens/product/cartier-eyewear/accessories/glasses/santos-de-cartier-aviator-style-silver-tone-glasses/46376663163187923",
-          "description": "The Santos design codes on an aviator-inspired optical frame — silver-tone metal with a double bridge and gold-tone accents."
+          "model": "Two-Tone Rectangular Glasses CT0613O",
+          "image": "images/optical/cartier/Two-Tone-Rectangular-Glasses-CT0613O.jpg",
+          "detail_url": "https://www.fashioneyewear.com/en-us/products/cartier-ct0613o",
+          "description": "A full-rim rectangular metal frame pairing a silver-tone front with gold-tone temples and a Cartier logo plaque."
         },
         {
-          "model": "Motifs de Cartier D-Frame Titanium Glasses",
-          "image": "images/optical/cartier/Motifs-de-Cartier-D-Frame-Titanium-Glasses.jpg",
-          "detail_url": "https://www.mrporter.com/en-us/mens/product/cartier-eyewear/accessories/glasses/motifs-de-cartier-d-frame-gold-and-silver-tone-titanium-glasses/46376663163187899",
-          "description": "Rimless D-shaped lenses on silver-tone titanium, finished with Cartier's elongated C hinge in gold tone."
+          "model": "C Décor Rimless Rectangular Glasses CT0344O",
+          "image": "images/optical/cartier/C-Decor-Rimless-Rectangular-Glasses-CT0344O.jpg",
+          "detail_url": "https://www.fashioneyewear.com/en-us/products/cartier-ct0344o",
+          "description": "A classic rimless rectangle on light temples, with lacquered Godron and C Décor hinges and a Double C Décor signature on the nose pads."
         },
         {
-          "model": "Rectangle-Frame Gold-Tone Optical Glasses",
-          "image": "images/optical/cartier/Rectangle-Frame-Gold-Tone-Optical-Glasses.jpg",
-          "detail_url": "https://www.mrporter.com/en-us/mens/product/cartier-eyewear/accessories/glasses/rectangle-frame-gold-tone-optical-glasses/46376663162956192",
-          "description": "Discreet, featherlight rimless glasses made in France from gold-tone metal, with laser-cut rectangular lenses."
+          "model": "Rimless Rectangular Glasses CT0485O",
+          "image": "images/optical/cartier/Rimless-Rectangular-Glasses-CT0485O.jpg",
+          "detail_url": "https://www.fashioneyewear.com/en-us/products/cartier-ct0485o",
+          "description": "A rimless rectangular frame with gold-tone hardware and bold black temples."
         },
         {
-          "model": "Signature C Acetate and Gold-Tone Glasses",
-          "image": "images/optical/cartier/Signature-C-Acetate-and-Gold-Tone-Glasses.jpg",
-          "detail_url": "https://www.mrporter.com/en-us/mens/product/cartier-eyewear/accessories/glasses/signature-c-acetate-and-gold-tone-glasses/46376663163032933",
-          "description": "A versatile rimless frame with black acetate temple tips and Signature C hardware at the hinges."
+          "model": "Rimless Round Glasses CT0455OJ",
+          "image": "images/optical/cartier/Rimless-Round-Glasses-CT0455OJ.jpg",
+          "detail_url": "https://www.fashioneyewear.com/en-us/products/cartier-ct0455oj",
+          "description": "A soft rimless round shape with silver-tone hardware and rich burgundy temples."
         },
         {
           "model": "Faceted Acetate Rectangular Glasses CT0291O",
